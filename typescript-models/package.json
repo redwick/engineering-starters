@@ -1,0 +1,6 @@
+{
+  "name": "model-client",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --experimental-strip-types --test client.test.ts" }
+}

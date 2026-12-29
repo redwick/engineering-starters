@@ -1,0 +1,13 @@
+**/node_modules/
+**/target/
+**/bin/Debug/
+**/bin/Release/
+**/obj/
+**/__pycache__/
+**/dist/
+**/.angular/
+*.db
+*.class
+.env
+.idea/
+.vscode/

@@ -1,0 +1,16 @@
+{
+ "version":1,
+ "projects":{
+  "player":{
+   "projectType":"application",
+   "root":"",
+   "sourceRoot":"src",
+   "architect":{
+    "build":{"builder":"@angular/build:application","options":{
+     "browser":"src/main.ts","index":"src/index.html","tsConfig":"tsconfig.json","outputPath":"dist/player","polyfills":["zone.js"]
+    }},
+    "serve":{"builder":"@angular/build:dev-server","options":{"buildTarget":"player:build"}}
+   }
+  }
+ }
+}
